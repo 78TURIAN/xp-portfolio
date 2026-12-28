@@ -1,0 +1,40 @@
+
+# XP Portfolio - EditorConfig
+root = true
+
+# Default settings
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# JavaScript and TypeScript
+[*.{js,jsx,ts,tsx,mjs,cjs,mts,cts}]
+indent_size = 2
+
+# Stylesheets
+[*.{css,scss}]
+indent_size = 2
+
+# Configuration files
+[*.{json,jsonc,yml,yaml,toml}]
+indent_size = 2
+
+# Markdown
+[*.{md,mdx}]
+trim_trailing_whitespace = false
+
+# PowerShell
+[*.ps1]
+indent_size = 4
+
+# Windows scripts
+[*.{bat,cmd}]
+end_of_line = crlf
+
+# Makefiles
+[{Makefile,makefile,*.mk}]
+indent_style = tab
